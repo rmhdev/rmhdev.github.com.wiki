@@ -3,6 +3,13 @@
 | Code | Description |
 | ---- | ----------- |
 | `svn status` | Status of your copy of the repository |
+| `svn info` | Basic information of the repository |
+
+### Checking out projects
+| Code | Description |
+| ---- | ----------- |
+| `svn checkout http://svn.example.com/project` | Check out |
+
 
 ### Ignoring files, folders
 
