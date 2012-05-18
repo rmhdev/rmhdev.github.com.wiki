@@ -9,6 +9,7 @@
 | ---- | ----------- |
 | `show databases;` | List all databases |
 | `use db_name;` | Access to a DB |
+| `show tables;` | List all tables from current DB |
 
 ### Others
 | Code | Description |
