@@ -13,4 +13,4 @@
 ### Others
 | Code | Description |
 | ---- | ----------- |
-| `mysqldump --user=my_username --password=my_pass db_name --opt | gzip > backup.gz` | Generate zipped backup |
+| `mysqldump --user=my_username --password=my_pass db_name --opt \| gzip > backup.gz` | Generate zipped backup |
