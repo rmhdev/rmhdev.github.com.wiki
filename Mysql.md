@@ -8,8 +8,10 @@
 | Code | Description |
 | ---- | ----------- |
 | `show databases;` | List all databases |
-| `use db_name;` | Access to a DB |
+| `use [db_name];` | Access to a DB |
 | `show tables;` | List all tables from current DB |
+| `describe [table_name];` | To see database's field formats. |
+| `show columns from [table_name];` | Information about the table |
 
 ### Others
 | Code | Description |
