@@ -15,7 +15,7 @@ Display information about chemical elements.
 
 * [Periodic Table](http://en.wikipedia.org/wiki/Periodic_table): all the chemical elements.
 * [Hydrogen](http://en.wikipedia.org/wiki/Hydrogen): example of one chemical element.
-* [Element Categories](http://en.wikipedia.org/wiki/Collective_names_of_groups_of_like_elements): gropus of elements.
+* [Element Categories](http://en.wikipedia.org/wiki/Collective_names_of_groups_of_like_elements): groups of elements.
 
 ## Infrastructure
 
