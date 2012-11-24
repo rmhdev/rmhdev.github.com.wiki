@@ -24,17 +24,21 @@ Display information about chemical elements.
 ## Basic proposal
 
 **Home page:**
-
 * Filter by:
   * Name (autocompleting input).
 * "Random element" button.
 
-** Show element **
-
+**Show element**
 * Name.
+* Description.
+* Basic properties.
 * Group.
-* Related elements.
+* Related elements (links to other elements).
 
+**Group of elements**
+* Name.
+* Description.
+* List of elements (links).
 
 
 ## Infrastructure
