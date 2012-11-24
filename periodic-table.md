@@ -1,7 +1,10 @@
 Display information about chemical elements.
 
-## Target
+## Requirements
 
+* Must be web app:
+  * First version must be for mobile device.
+  * Maybe for desktop (in the future).
 * Search using filters:
   * Name.
   * Category.
