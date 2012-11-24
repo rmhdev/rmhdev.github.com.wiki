@@ -9,11 +9,6 @@ Welcome to the rmhdev.github.com wiki!
 
 ## Pet project ideas
 
-### Periodic table
-
-Display information about chemical elements.
-
-**Resources**
-
-* [Periodic Table](http://en.wikipedia.org/wiki/Periodic_table): all the chemical elements
-* [Hydrogen](http://en.wikipedia.org/wiki/Hydrogen): example of one chemical element
+| Name | Description |
+| ---- | ---- |
+| [Periodic Table](periodic-table)| Display information about chemical elements |
