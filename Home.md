@@ -4,8 +4,8 @@ Welcome to the rmhdev.github.com wiki!
 
 | Type | Description |
 | ---- | ---- |
-| [SVN](svn)| The RCS used at work |
-| [MySQL](mysql)| A great RDBMS |
+| [SVN](wiki/svn)| The RCS used at work |
+| [MySQL](wiki/mysql)| A great RDBMS |
 
 ## Pet project ideas
 
