@@ -12,3 +12,7 @@ Welcome to the rmhdev.github.com wiki!
 ### Periodic table
 
 Display information about chemical elements.
+
+**Resources**
+
+Wikipedia: [Periodic Table](http://en.wikipedia.org/wiki/Periodic_table)
