@@ -2,13 +2,15 @@ Display information about chemical elements.
 
 ## Requirements
 
-* Must be web app:
-  * First version must be for mobile device.
-  * Maybe for desktop (in the future).
+* App must be for mobile devices.
+  * For ALL devices.
+  * Maybe for desktop (optional).
+* Language: must be in english.
+  * In the future, multilingual: es, eu, ... (optional)
 * Search using filters:
   * Name.
   * Category.
-  * Others? (optional)
+  * Others? (optional).
 * View an specific element:
   * Show basic info.
   * Link to other elements (same category).
