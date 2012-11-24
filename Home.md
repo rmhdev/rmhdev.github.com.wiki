@@ -11,4 +11,4 @@ Welcome to the rmhdev.github.com wiki!
 
 | Name | Description |
 | ---- | ---- |
-| [Periodic Table](periodic-table)| Display information about chemical elements |
+| [Periodic Table](wiki/periodic-table)| Display information about chemical elements |
