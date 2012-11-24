@@ -1,16 +1,23 @@
 Display information about chemical elements.
 
-## Target.
+## Target
 
-Search
+* Search by filters:
+  * Name.
+  * Category.
+  * Others?
+* View an specific element:
+  * Show basic info.
+  * Link to other elements (same category).
+* View random element.
 
-
-## Resources.
+## Resources
 
 * [Periodic Table](http://en.wikipedia.org/wiki/Periodic_table): all the chemical elements.
 * [Hydrogen](http://en.wikipedia.org/wiki/Hydrogen): example of one chemical element.
+* [Element Categories](http://en.wikipedia.org/wiki/Collective_names_of_groups_of_like_elements)
 
-## Infrastructure.
+## Infrastructure
 
 * Chemical elements:
   * We need to obtain the information of chemical elements somewhere in the interwebz.
@@ -19,5 +26,3 @@ Search
   * We need it to consume the information.
   * It will let us create different apps.
   * How? Silex, Slim, ...
-
-
