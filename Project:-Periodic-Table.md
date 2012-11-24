@@ -1,5 +1,3 @@
-## Target
-
 Display information about chemical elements.
 
 ## Resources
