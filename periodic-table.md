@@ -7,7 +7,13 @@ Display information about chemical elements.
 
 ## Infrastructure
 
+* Chemical elements
+  * We need to obtain the information of chemical elements somewhere in the interwebz.
+  * How? APIs, scrapping, ...
+
 * RESTful web API
   * We need it to consume the information.
   * It will let us create different apps.
+  * How? Silex, Slim, ...
+
 
