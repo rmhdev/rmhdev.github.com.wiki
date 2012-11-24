@@ -2,7 +2,7 @@ Display information about chemical elements.
 
 ## Target
 
-* Search by filters:
+* Search using filters:
   * Name.
   * Category.
   * Others?
