@@ -8,7 +8,6 @@ Display information about chemical elements.
 ## Infrastructure
 
 * RESTful web API
-
-** We need it to consume the information.
-** It will let us create different apps.
+  * We need it to consume the information.
+  * It will let us create different apps.
 
