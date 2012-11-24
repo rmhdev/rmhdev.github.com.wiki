@@ -13,12 +13,27 @@ Display information about chemical elements.
   * Show basic info.
   * Link to other elements (same category).
 * View random element.
+* Favorite elements.
 
 ## Resources
 
 * [Periodic Table](http://en.wikipedia.org/wiki/Periodic_table): all the chemical elements.
 * [Hydrogen](http://en.wikipedia.org/wiki/Hydrogen): example of one chemical element.
 * [Element Categories](http://en.wikipedia.org/wiki/Collective_names_of_groups_of_like_elements): groups of elements.
+
+## Basic proposal
+
+**Home page:**
+* Filter by:
+  * Name (autocompleting input).
+* "Random element" button.
+
+** Show element **
+* Name.
+* Group.
+* Related elements.
+
+
 
 ## Infrastructure
 
