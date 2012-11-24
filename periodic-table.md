@@ -24,11 +24,13 @@ Display information about chemical elements.
 ## Basic proposal
 
 **Home page:**
+
 * Filter by:
   * Name (autocompleting input).
 * "Random element" button.
 
 ** Show element **
+
 * Name.
 * Group.
 * Related elements.
