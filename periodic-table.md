@@ -8,12 +8,13 @@ Display information about chemical elements.
 * Search using filters:
   * Name.
   * Category.
-  * Others?
+  * Others? (optional)
 * View an specific element:
   * Show basic info.
   * Link to other elements (same category).
 * View random element.
-* Favorite elements.
+* Favorite elements (optional).
+* Share elements (r u serious? optional).
 
 ## Resources
 
@@ -32,17 +33,15 @@ Display information about chemical elements.
 * Name.
 * Description.
 * Basic properties.
-* Group.
-* Related elements (links to other elements).
+* Group (with link).
+* Related elements (with links).
 
 **Group of elements**
 * Name.
 * Description.
-* List of elements (links).
-
+* List of elements (with links).
 
 ## Infrastructure
-
 * Chemical elements:
   * We need to obtain the information of chemical elements somewhere in the interwebz.
   * How? APIs, scrapping, ...
