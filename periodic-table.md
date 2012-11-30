@@ -50,4 +50,7 @@ Display information about chemical elements.
 * RESTful web API:
   * We need it to consume the information.
   * It will let us create different apps.
-  * How? Silex, Slim, ...
+  * How? 
+    * Silex, Slim, ...
+    * Nodejs (very interested in this one).
+  * Info must be in a database: MongoDB, PostgreSQL.
