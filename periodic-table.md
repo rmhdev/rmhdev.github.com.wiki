@@ -66,17 +66,17 @@ Display information about chemical elements.
 {
   [{
     "name": "Alkali Metals",
-    "group": "1",
-    "elements": "7".,
+    "slug": "alkali-metal",
+    "numberOfElements": "7",
     "_links": [{
-      "self": "/categories/alkali-metals"
+      "self": "/categories/alkali-metal"
     }]
   },{
     "name": "Alkaline earth metals",
-    "group": "2",
-    "elements": "12",
+    "slug": "alkaline-earth-metal",
+    "numberOfElements": "12",
     "_links": [{
-      "self": "/categories/alkaline-earth-metals"
+      "self": "/categories/alkaline-earth-metal"
     }
   },]
 }
