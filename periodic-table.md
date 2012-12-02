@@ -115,3 +115,29 @@ Display information about chemical elements.
   ]
 }
 ```
+
+`GET /elements`
+
+```json
+{
+  "page": "1",
+  "totalPages": "12",
+  "elementsPerPage": "10",
+  "elements": [
+    {
+      "name": "Hydrogen",
+      "number": 1,
+      "group": 1,
+      "period": 1,
+      "symbol": "H",
+      "slug": "h",
+      "_links": [
+        {
+          "self": "elements/h",
+          "category": "categories/non-metal"
+        }
+      ]
+    }
+  ]
+}
+```
