@@ -121,8 +121,8 @@ Display information about chemical elements.
 ```json
 {
   "page": "1",
-  "totalPages": "12",
-  "elementsPerPage": "10",
+  "maxPage": "12",
+  "itemsPerPage": "10",
   "elements": [
     {
       "name": "Hydrogen",
