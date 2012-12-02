@@ -84,3 +84,29 @@ Display information about chemical elements.
   ]
 }
 ```
+
+`GET /categories/alkali-metal`
+
+```json
+{
+  "name": "Alkali Metals",
+  "slug": "alkali-metal",
+  "elements": [
+    {
+      "name": "Lithium",
+      "symbol": "Li",
+      "slug": "li",
+      "_links": [
+        {
+          "self": "elements/li"
+        }
+      ]
+    }
+  ],
+  "_links": [
+    {
+      "self": "/categories/alkali-metal"
+    }
+  ]
+}
+```
