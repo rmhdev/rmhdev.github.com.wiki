@@ -60,23 +60,23 @@ Display information about chemical elements.
 
 ## API calls
 
-GET /groups
+`GET /categories`
 
 ```json
 {
   [{
     "name": "Alkali Metals",
     "group": "1",
-    "elements": "7".
+    "elements": "7".,
     "_links": [{
-      "self": "/groups/1"
+      "self": "/categories/alkali-metals"
     }]
   },{
     "name": "Alkaline earth metals",
     "group": "2",
     "elements": "12",
     "_links": [{
-      "self": "/groups/2"
+      "self": "/categories/alkaline-earth-metals"
     }
   },]
 }
