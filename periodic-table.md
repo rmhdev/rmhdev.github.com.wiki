@@ -126,17 +126,36 @@ Display information about chemical elements.
   "elements": [
     {
       "name": "Hydrogen",
+      "symbol": "H",
+      "slug": "h",
       "number": 1,
       "group": 1,
       "period": 1,
-      "symbol": "H",
-      "slug": "h",
       "_links": [
         {
           "self": "elements/h",
           "category": "categories/non-metal"
         }
       ]
+    }
+  ]
+}
+```
+
+`GET /elements/h`
+
+```json
+{
+  "name": "Hydrogen",
+  "symbol": "H",
+  "slug": "h",
+  "number": 1,
+  "group": 1,
+  "period": 1,
+  "_links": [
+    {
+      "self": "elements/h",
+      "category": "categories/non-metal"
     }
   ]
 }
