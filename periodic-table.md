@@ -56,3 +56,28 @@ Display information about chemical elements.
   * Lungojs (mobile framework).
   * Angularjs.
   * JQuery mobile (already worked with it months ago).
+
+
+## API calls
+
+GET /groups
+
+```json
+{
+  [{
+    "name": "Alkali Metals",
+    "group": "1",
+    "elements": "7".
+    "_links": [{
+      "self": "/groups/1"
+    }]
+  },{
+    "name": "Alkaline earth metals",
+    "group": "2",
+    "elements": "12",
+    "_links": [{
+      "self": "/groups/2"
+    }
+  },]
+}
+```
