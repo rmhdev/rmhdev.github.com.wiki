@@ -69,18 +69,22 @@ Display information about chemical elements.
       "name": "Alkali Metals",
       "slug": "alkali-metal",
       "numberOfElements": "7",
-      "_links": [{
-        "self": "/categories/alkali-metal"
-      }]
-    },{
+      "_links": [
+        {
+          "self": "/categories/alkali-metal"
+        }
+      ]
+    },
+    {
       "name": "Alkaline earth metals",
       "slug": "alkaline-earth-metal",
       "numberOfElements": "12",
-      "_links": [{
-        "self": "/categories/alkaline-earth-metal"
-      }
+      "_links": [
+        {
+          "self": "/categories/alkaline-earth-metal"
+        }
+      ]
     }
-
   ]
 }
 ```
@@ -94,6 +98,7 @@ Display information about chemical elements.
   "elements": [
     {
       "name": "Lithium",
+      "number": "3",
       "symbol": "Li",
       "slug": "li",
       "_links": [
