@@ -64,20 +64,23 @@ Display information about chemical elements.
 
 ```json
 {
-  [{
-    "name": "Alkali Metals",
-    "slug": "alkali-metal",
-    "numberOfElements": "7",
-    "_links": [{
-      "self": "/categories/alkali-metal"
-    }]
-  },{
-    "name": "Alkaline earth metals",
-    "slug": "alkaline-earth-metal",
-    "numberOfElements": "12",
-    "_links": [{
-      "self": "/categories/alkaline-earth-metal"
+  "categories": [
+    {
+      "name": "Alkali Metals",
+      "slug": "alkali-metal",
+      "numberOfElements": "7",
+      "_links": [{
+        "self": "/categories/alkali-metal"
+      }]
+    },{
+      "name": "Alkaline earth metals",
+      "slug": "alkaline-earth-metal",
+      "numberOfElements": "12",
+      "_links": [{
+        "self": "/categories/alkaline-earth-metal"
+      }
     }
-  },]
+
+  ]
 }
 ```
