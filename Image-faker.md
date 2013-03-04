@@ -59,3 +59,16 @@ Brief description of all the possibilities to create images using the parameters
   * Image size: 400x400
   * Format: gif
   * Text: "Donostia San Sebastiàn Vesterålen"
+
+Predefined images
+
+* `http://localhost/ntsc.png`
+  * Background color set to default
+  * Font color set to default
+  * Image size: 720x480
+  * Format: png
+* `http://localhost/yellow/pal.gif`
+  * Background color set to default
+  * Font color set to default
+  * Image size: 768x576
+  * Format: gif
