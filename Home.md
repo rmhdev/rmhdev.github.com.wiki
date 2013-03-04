@@ -12,3 +12,4 @@ Welcome to the rmhdev.github.com wiki!
 | Name | Description |
 | ---- | ---- |
 | [Periodic Table](wiki/periodic-table)| Display information about chemical elements |
+| [Image Faker](wiki/image-faker)| Create images dinamically |
