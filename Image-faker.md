@@ -60,7 +60,7 @@ Brief description of all the possibilities to create images using the parameters
   * Format: gif
   * Text: "Donostia San Sebastiàn Vesterålen"
 
-Predefined images
+**Predefined images**
 
 * `http://localhost/ntsc.png`
   * Background color set to default
