@@ -46,3 +46,16 @@ Brief description of all the possibilities to create images using the parameters
   * font color set to black (color name)
   * Image size: 400x400
   * Format: jpg
+
+**Personalized text**
+
+* `http://localhost/400x400.jpg?text=Hello+world`
+  * Image size: 400x400
+  * Format: jpg
+  * Text: "Hello world"
+* `http://localhost/white/blue/400x400.gif?text=Donostia+San+Sebastiàn+Vesterålen`
+  * Background color set to white (color name)
+  * Font color set to blue (color name)
+  * Image size: 400x400
+  * Format: gif
+  * Text: "Donostia San Sebastiàn Vesterålen"
