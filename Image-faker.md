@@ -21,13 +21,12 @@ Brief description of all the possibilities to create images using the parameters
 
 **Default image creator url**
 
-http://server.com/400x400.jpg
-http://server.com/100x300.png
-http://server.com/500x320.gif
+* http://localhost/400x400.jpg
+* http://localhost/100x300.png
+* http://localhost/500x320.gif
 
 Advanced image creator url
 
-http://server.com/000000/400x400.jpg : background color set to black (hexadecimal)
-http://server.com/red/400x400.jpg : background color set to red (color name)
-http://server.com/cccccc/000000/400x400.jpg : background color set to gray, font color set to black (hexadecimal)
-
+* `http://localhost/000000/400x400.jpg` : background color set to black (hexadecimal)
+* `http://localhost/red/400x400.jpg` : background color set to red (color name)
+* `http://localhost/cccccc/000000/400x400.jpg` : background color set to gray, font color set to black (hexadecimal)
