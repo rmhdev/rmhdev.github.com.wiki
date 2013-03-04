@@ -22,13 +22,27 @@ Brief description of all the possibilities to create images using the parameters
 **Default image creator url**
 
 * `http://localhost/400x400.jpg`
+  * Image size: 400x400
+  * Format: jpg
 * `http://localhost/100x300.png`
+  * Image size: 100x300
+  * Format: png
 * `http://localhost/500x320.gif`
+  * Image size: 500x320
+  * Format: gif
 
-Advanced image creator url
+**Advanced image creator url**
 
 * `http://localhost/000000/400x400.jpg` : 
   * background color set to black (hexadecimal)
   * Image size: 400x400
-* `http://localhost/red/400x400.jpg` : background color set to red (color name)
-* `http://localhost/cccccc/000000/400x400.jpg` : background color set to gray, font color set to black (hexadecimal)
+  * Format: jpg
+* `http://localhost/red/400x400.png` : 
+  * background color set to red (color name)
+  * Image size: 400x400
+  * Format: png
+* `http://localhost/cccccc/black/400x400.jpg` : 
+  * background color set to gray (hexadecimal)
+  * font color set to black (color name)
+  * Image size: 400x400
+  * Format: jpg
