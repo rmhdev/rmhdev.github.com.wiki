@@ -72,3 +72,10 @@ Brief description of all the possibilities to create images using the parameters
   * Font color set to default
   * Image size: 768x576
   * Format: gif
+
+## Infrastructure
+
+* `Silex`, for the controller
+  * http://silex.sensiolabs.org/
+* `Imagine`, for image creation/manipulation
+  * http://imagine.readthedocs.org/
