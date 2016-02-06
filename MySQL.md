@@ -13,18 +13,18 @@
 | `describe [table_name];` | To see database's field formats. |
 | `show columns from [table_name];` | Information about the table |
 
+**Create database**
+
+```sql
+CREATE DATABASE `my-db` CHARACTER SET utf8 COLLATE utf8_general_ci;
+```
+
 ### Others
 
 **Launch mysql**
 
 ```sh
 mysqld_safe --port=8889 --socket=/tmp/mysql/mysql.sock --pid-file=/tmp/mysql/mysql.pid --log-error=mysql-log.log &
-```
-
-**Create database**
-
-```sql
-CREATE DATABASE `my-db` CHARACTER SET utf8 COLLATE utf8_general_ci;
 ```
 
 **Generate backup**
