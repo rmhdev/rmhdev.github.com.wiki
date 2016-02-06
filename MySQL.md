@@ -14,6 +14,15 @@
 | `show columns from [table_name];` | Information about the table |
 
 ### Others
-| Code | Description |
-| ---- | ----------- |
-| `mysqldump --user=my_username --password=my_pass db_name --opt ` | Generate backup |
+
+**Launch mysql**
+
+```sh
+mysqld_safe --port=8889 --socket=/tmp/mysql/mysql.sock --pid-file=/tmp/mysql/mysql.pid --log-error=mysql-log.log &
+```
+
+**Generate backup**
+
+```sql
+mysqldump --user=my_username --password=my_pass db_name --opt
+```
