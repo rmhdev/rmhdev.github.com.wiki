@@ -3,6 +3,8 @@
 [Functional programming basics. What's it all about?][fp-basics]
 By Robert C. Martin
 
+> Abandon all assignment, ye who enter here.
+
 **Referential Transparency**
 
 >  in any given sentence, you can replace the words in that sentence with their definitions, and not change the meaning of the sentence.
