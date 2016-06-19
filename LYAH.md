@@ -1,4 +1,4 @@
-# Learn you a Haskell
+# Helpful articles
 
 [Functional programming basics. What's it all about?][fp-basics]
 By Robert C. Martin
