@@ -64,3 +64,20 @@ Get element in position i
 ghci> [9.4,33.2,96.2,11.2,23.25] !! 1  
 33.2
 ```
+
+List functions:
+
+* `head`: give me the first element
+* `tail`: give me all elements except first
+* `last`: give me the last element
+* `init`: give me all elements except last
+* `length`: give me the number of elements
+* `null`: is the list empty?
+* `reverse`
+* `take n`: extract the first `n` elements
+* `drop n`: remove the first `n` elements
+* `maximum`
+* `minimum`
+* `sum`
+* `product`
+* `elem`: is `n` in the list?
