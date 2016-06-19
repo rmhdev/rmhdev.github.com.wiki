@@ -47,7 +47,8 @@ $
 Concatenation of lists (watch out with left size!)
 
 ```
-['w','o'] ++ ['o','t']
+ghci> ['w','o'] ++ ['o','t']
+['w','o','o','t']
 ```
 
 *Concatenate an element with a list*
