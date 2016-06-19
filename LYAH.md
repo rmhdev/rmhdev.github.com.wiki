@@ -18,3 +18,19 @@ Read it carefully, lots of things are happening here!
 ```haskell
 (take 25 (squares-of (integers)))
 ```
+
+# Book
+
+**Basic GHCI**
+
+```bash
+$ ghci
+Prelude> :l baby.hs
+[1 of 1] Compiling Main             ( baby.hs, interpreted )
+Ok, modules loaded: Main.
+*Main> doubleMe 2
+4
+*Main> :q
+Leaving GHCi.
+$ 
+```
