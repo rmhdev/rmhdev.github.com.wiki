@@ -34,3 +34,25 @@ Ok, modules loaded: Main.
 Leaving GHCi.
 $ 
 ```
+
+**Lists**
+
+* Lists are homogenous data structures
+
+```
+[1,2,3,4,5,6]
+['h','e','l','l','o']
+```
+
+Concatenation of lists (watch out with left size!)
+
+```
+['w','o'] ++ ['o','t']
+```
+
+*Concatenate an element with a list*
+
+```
+ghci> 5:[1,2,3,4,5]  
+[5,1,2,3,4,5]
+```
