@@ -51,9 +51,16 @@ ghci> ['w','o'] ++ ['o','t']
 ['w','o','o','t']
 ```
 
-*Concatenate an element with a list*
+Concatenate an element with a list
 
 ```
 ghci> 5:[1,2,3,4,5]  
 [5,1,2,3,4,5]
+```
+
+Get element in position i
+
+```
+ghci> [9.4,33.2,96.2,11.2,23.25] !! 1  
+33.2
 ```
